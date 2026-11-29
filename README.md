@@ -1,4 +1,15 @@
+<!-- HOUSE TRACKER MARK · HT·CODE·0028·B87ACB5D · Chais Sabir Kajir Allah Hill the Great · SCROLLVERSE · Omnitech1 · Founder's Seal — 963 Hz Crown Frequency · QR Prophet Seal — Twin-Prophet-01 · Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C · Rose Gold Seal · Use tracked under the License & Purchase Framework (Schedule T). -->
+
 # londyn-legacy-protocol
+
+> **House Tracker Mark — HT·CODE·0028·B87ACB5D**
+> Chais Sabir Kajir Allah Hill the Great
+> SCROLLVERSE · Omnitech1
+> Founder's Seal — 963 Hz Crown Frequency
+> QR Prophet Seal — Twin-Prophet-01
+> Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C
+> Rose Gold Seal
+
 This repository anchors the Princess Protocol with rose-gold encryption and serves as the sovereign foundation for Londyn’s Eternal Legacy. It will include patent records, rose-gold encryption documentation, and scalable systems to protect and multiply the ScrollSoul Empire.
 
 ---
